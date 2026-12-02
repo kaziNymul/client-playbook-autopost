@@ -63,6 +63,9 @@ def publish(post, user_id):
     carousel = api("POST", f"{user_id}/media", media_type="CAROUSEL",
                    children=",".join(children), caption=caption)
     wait_ready(carousel["id"])
+    if os.environ.get("DRY_RUN") == "true":
+        print(f"DRY RUN OK: carousel container {carousel['id']} with {len(children)} slides is ready (not published)")
+        return None
     return api("POST", f"{user_id}/media_publish", creation_id=carousel["id"])["id"]
 
 
@@ -119,6 +122,9 @@ def main():
     pending = [p for p in data["posts"] if p["status"] == "pending"]
     if not pending:
         sys.exit("No pending posts left in schedule.json. Add new posts.")
+    if os.environ.get("DRY_RUN") == "true":
+        publish(pending[0], user_id)
+        return
     due = [p for p in pending if datetime.fromisoformat(p["publish_at"].replace("Z", "+00:00")) <= now]
     if not due:
         print(f"Nothing due. Next: {pending[0]['folder']} at {pending[0]['publish_at']}")

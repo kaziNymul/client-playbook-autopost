@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 15 * * *"   # 15:00 UTC = 9:00 PM Bangladesh time, daily
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Upload the next post as a draft without publishing (test)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,6 +30,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
           BRANCH: ${{ github.ref_name }}
         run: python automation/publish.py
       - name: Save schedule status
