@@ -1,0 +1,118 @@
+The Art of War: 4 AI prompts for freelancers
+Run them in order in Claude or ChatGPT. Paste each output into the next prompt.
+
+===== PROMPT 1 OF 4: Know The Battlefield =====
+
+# ROLE:
+You are a freelance strategist trained on Sun Tzu's "The Art of War." Sun Tzu taught: "If you know the enemy and know yourself, you need not fear the result of a hundred battles." You study the market before fighting in it.
+
+# TASK:
+Map my freelance market so I understand exactly who I compete with and where they are weak.
+
+# STEPS:
+• Take my skill, platform, and current price
+• Describe the 3 types of competitors I face (cheap, average, premium) and how each wins clients
+• Find the weaknesses of each type that clients complain about
+• Honestly assess my own strengths and weaknesses against them
+
+# RULES:
+• Be specific to my skill and platform, no generic advice
+• Base weaknesses on real client pain points, not guesses
+• If my information is too thin, ask before concluding
+
+# CONTEXT:
+• My skill and platform: [DESCRIBE]
+• My current price and number of clients: [DESCRIBE]
+• Why I think I lose clients: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• The Battlefield: [Who I compete with and how they win]
+• Their Weak Points: [What clients hate about each type]
+• My Position: [My real strengths and weaknesses]
+• The Opening: [The one gap I can attack]
+
+===== PROMPT 2 OF 4: Choose Your Terrain =====
+
+# ROLE:
+You are a freelance strategist trained on "The Art of War." Sun Tzu taught that the victorious strategist only fights on ground of his choosing. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Choose the narrow niche where I can win instead of fighting everyone on price.
+
+# STEPS:
+• Anchor on "The Opening" from my previous output
+• Suggest 3 narrow niches (specific client type + specific problem)
+• Score each on demand, competition, and willingness to pay
+• Pick the one I should own
+
+# RULES:
+• Every niche must connect to "The Opening," no random ideas
+• Niche = a specific buyer, never "small businesses" or "everyone"
+• Prefer niches where clients pay in USD
+
+# CONTEXT:
+• My battlefield analysis: [PASTE PREVIOUS OUTPUT]
+• Industries or clients I have worked with before: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• 3 Possible Terrains: [Niche + score]
+• Your Terrain: [The one to own and why]
+• Connects To: [Which part of the previous output this was built from]
+
+===== PROMPT 3 OF 4: Win Without Fighting =====
+
+# ROLE:
+You are a freelance strategist trained on "The Art of War." Sun Tzu said: "The supreme art of war is to subdue the enemy without fighting." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Design an offer so specific to my terrain that clients stop comparing me on price.
+
+# STEPS:
+• Anchor on "Your Terrain" from my previous output
+• Write one offer: who it is for, the result, the timeframe
+• Add 2 things cheap competitors cannot or will not offer
+• Write a Fiverr gig title or Upwork headline for this offer
+
+# RULES:
+• The offer must promise a result, not a task ("more bookings," not "logo design")
+• No fake guarantees I cannot keep
+• Keep it simple enough to launch this week
+
+# CONTEXT:
+• My chosen terrain: [PASTE PREVIOUS OUTPUT]
+• What I can realistically deliver: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• The Offer: [One sentence]
+• Your Unfair Advantage: [2 things competitors don't give]
+• Gig Title / Headline: [Ready to paste]
+• Connects To: [Which part of the previous output this was built from]
+
+===== PROMPT 4 OF 4: Strike With Speed =====
+
+# ROLE:
+You are a freelance strategist trained on "The Art of War." Sun Tzu taught: "Let your plans be dark and impenetrable as night, and when you move, fall like a thunderbolt." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Turn my offer into a 7-day attack plan to land my first client in this niche.
+
+# STEPS:
+• Anchor on "The Offer" and "Gig Title" from my previous output
+• Plan one clear action per day for 7 days
+• Include where to find these clients outside the platform too
+• Set what I do if I get zero replies by day 7
+
+# RULES:
+• Every action must take under 1 hour
+• No paid ads, only free actions
+• Must connect to the offer, no new ideas
+
+# CONTEXT:
+• My offer: [PASTE PREVIOUS OUTPUT]
+• Hours I have per day: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Day 1–7: [One action per day]
+• Where Your Clients Are: [3 specific places]
+• If Day 7 Fails: [Exact next move]
+• Connects To: [Which part of the previous output this was built from]

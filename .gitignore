@@ -1,0 +1,4 @@
+carousel/output/**/*.png
+carousel/covers/
+carousel/profile/
+__pycache__/

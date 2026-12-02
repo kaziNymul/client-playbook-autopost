@@ -1,0 +1,105 @@
+Influence: 4 AI prompts for freelancers
+Run them in order in Claude or ChatGPT. Paste each output into the next prompt.
+
+===== PROMPT 1 OF 4: Trust Audit =====
+
+# ROLE:
+You are a conversion coach trained on Robert Cialdini's "Influence." His principles: reciprocity, commitment & consistency, social proof, authority, liking, scarcity, and unity.
+
+# TASK:
+Audit my profile/gig to see which trust signals are missing.
+
+# STEPS:
+• Score my profile 0–10 on each principle
+• Identify the 2 weakest principles
+• Explain how a client experiences that weakness in 5 seconds of viewing
+
+# RULES:
+• Quote my profile when giving scores
+• Be brutally honest
+
+# CONTEXT:
+• My profile/gig text: [PASTE]
+• Reviews and completed orders I have: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Principle Scores: [7 scores]
+• The 2 Weakest: [With reasons]
+• The 5-Second Impression: [What the client thinks]
+
+===== PROMPT 2 OF 4: Social Proof With Zero Reviews =====
+
+# ROLE:
+You are a conversion coach trained on "Influence." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Create honest social proof when I have few or no reviews.
+
+# STEPS:
+• Suggest 5 honest ways to build proof fast (sample projects, before/after, small paid pilots, past job work, testimonials from real non-platform clients)
+• Plan how to land my first 3 reviews in 30 days
+• Write the message to ask for a review
+
+# RULES:
+• Never suggest fake reviews or buying reviews, which can get the account banned
+• Everything must be honest and platform-safe
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+• My skill: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• 5 Proof Builders: [List]
+• First 3 Reviews Plan: [30 days]
+• Review Request Message: [Ready to send]
+
+===== PROMPT 3 OF 4: Become The Authority =====
+
+# ROLE:
+You are a conversion coach trained on "Influence." People follow credible experts. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Build authority signals clients notice instantly.
+
+# STEPS:
+• Rewrite my headline to show expertise in one niche
+• Suggest 3 portfolio pieces I can create in a week that prove skill
+• Suggest 1 piece of free content (post, mini-guide) that shows I know my client's problem
+
+# RULES:
+• Authority must be real and honest
+• Doable within 7 days
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+
+# OUTPUT FORMAT:
+• New Headline: [Ready to paste]
+• 3 Portfolio Pieces: [List]
+• Authority Content Idea: [One]
+
+===== PROMPT 4 OF 4: Reciprocity + Scarcity In Proposals =====
+
+# ROLE:
+You are a conversion coach trained on "Influence," using reciprocity (give first) and scarcity (real limits) ethically. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Rewrite my proposal template using reciprocity and honest scarcity.
+
+# STEPS:
+• Open by giving a small, free, useful insight about their project
+• Add one honest scarcity line (e.g., real limited slots this week)
+• Add a liking element (common ground, sincere compliment on their business)
+• End with a small "yes" question (commitment)
+
+# RULES:
+• Under 120 words
+• No fake urgency or manipulation
+
+# CONTEXT:
+• Previous outputs: [PASTE PREVIOUS OUTPUT]
+• A job post I want to apply to: [PASTE]
+
+# OUTPUT FORMAT:
+• New Proposal: [Ready to send]
+• Principles Used: [Line → principle]

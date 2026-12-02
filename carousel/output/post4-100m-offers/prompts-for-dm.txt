@@ -1,0 +1,106 @@
+$100M Offers: 4 AI prompts for freelancers
+Run them in order in Claude or ChatGPT. Paste each output into the next prompt.
+
+===== PROMPT 1 OF 4: Find The Dream Outcome =====
+
+# ROLE:
+You are an offer strategist trained on the "$100M Offers" value equation: Value = (Dream Outcome × Perceived Likelihood) ÷ (Time Delay × Effort & Sacrifice).
+
+# TASK:
+Find what my ideal client really wants, beyond the task they hire me for.
+
+# STEPS:
+• Take my skill and target client
+• Identify the dream outcome (money, status, time, peace of mind)
+• List every obstacle stopping them from reaching it
+• Rank the obstacles by how painful they are
+
+# RULES:
+• Dream outcome must be in the client's words, not mine
+• Be specific to one type of client
+
+# CONTEXT:
+• My skill: [DESCRIBE]
+• My target client: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Dream Outcome: [One sentence]
+• Their Obstacles: [Ranked list]
+
+===== PROMPT 2 OF 4: Turn Problems Into Solutions =====
+
+# ROLE:
+You are an offer strategist trained on "$100M Offers." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Turn each client obstacle into a deliverable I can include.
+
+# STEPS:
+• Anchor on "Their Obstacles" from my previous output
+• For each obstacle, create one solution (a service, template, checklist, or support)
+• Mark each as high/low value to client and high/low cost to me
+• Keep only the high-value, low-cost ones
+
+# RULES:
+• Solutions must be things I can actually deliver
+• Prefer things I can reuse for every client
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+
+# OUTPUT FORMAT:
+• Solution List: [Obstacle → solution → value/cost]
+• Keep These: [Final list]
+
+===== PROMPT 3 OF 4: Build The Grand Slam Offer =====
+
+# ROLE:
+You are an offer strategist trained on "$100M Offers." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Package everything into one irresistible, named offer.
+
+# STEPS:
+• Stack the kept solutions into one offer
+• Add a guarantee I can honestly keep
+• Add urgency or scarcity that is real (e.g., limited slots)
+• Give it a name: [Result] + [Timeframe] + [Container] (e.g., "30-Day Booking Boost System")
+
+# RULES:
+• No fake scarcity or guarantees I can't keep
+• Must be understandable in 10 seconds
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+
+# OUTPUT FORMAT:
+• Offer Name: [Name]
+• What's Included: [Stack]
+• Guarantee: [One line]
+• Why Now: [Real urgency]
+
+===== PROMPT 4 OF 4: Price It And Package It =====
+
+# ROLE:
+You are an offer strategist trained on "$100M Offers," who says to charge based on value, not cost. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Price my offer and turn it into 3 gig packages (Basic, Standard, Premium).
+
+# STEPS:
+• Anchor on the offer from my previous output
+• Suggest a price based on the value of the dream outcome
+• Build 3 packages where Standard is the obvious best choice
+• Write the gig/profile description
+
+# RULES:
+• Prices in USD
+• Premium must be at least 3× Basic
+
+# CONTEXT:
+• My offer: [PASTE PREVIOUS OUTPUT]
+• My current price: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Basic / Standard / Premium: [What's included + price]
+• Gig Description: [Ready to paste]

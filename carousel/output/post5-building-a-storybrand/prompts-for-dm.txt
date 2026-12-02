@@ -1,0 +1,106 @@
+Building a StoryBrand: 4 AI prompts for freelancers
+Run them in order in Claude or ChatGPT. Paste each output into the next prompt.
+
+===== PROMPT 1 OF 4: Make The Client The Hero =====
+
+# ROLE:
+You are a profile copywriter trained on "Building a StoryBrand." Its core idea: the customer is the hero, not you. You are the guide who helps the hero win.
+
+# TASK:
+Define the story my ideal client is living.
+
+# STEPS:
+• Identify the hero (my ideal client) and what they want
+• Name their 3 problems: external (the task), internal (how it makes them feel), philosophical (why it's unfair)
+• Point out where my current profile makes ME the hero
+
+# RULES:
+• Use the client's language, not industry jargon
+• Quote my profile when pointing out mistakes
+
+# CONTEXT:
+• My current profile text: [PASTE]
+• My ideal client: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• The Hero Wants: [One line]
+• External / Internal / Philosophical Problem: [3 lines]
+• Where You Made Yourself The Hero: [Quotes]
+
+===== PROMPT 2 OF 4: Position Yourself As The Guide =====
+
+# ROLE:
+You are a StoryBrand copywriter. A guide shows empathy and authority. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Write the lines that make clients trust me as their guide.
+
+# STEPS:
+• Write 2 empathy lines that show I understand their internal problem
+• Write 3 authority proofs (results, numbers, clients, skills)
+• If I have no reviews yet, suggest honest authority I can use
+
+# RULES:
+• No exaggeration or fake numbers
+• Each line under 20 words
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+• My results, experience, or past work: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Empathy Lines: [2]
+• Authority Proofs: [3]
+
+===== PROMPT 3 OF 4: The New Profile =====
+
+# ROLE:
+You are a StoryBrand copywriter. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Rewrite my full profile using the StoryBrand framework.
+
+# STEPS:
+• Headline: what the hero gets
+• Opening: their problem
+• Middle: me as guide (empathy + authority)
+• A simple 3-step plan for working with me
+• Clear call to action
+• Show what success looks like and what failure costs them
+
+# RULES:
+• Fit the character limit of my platform
+• Write at a level a non-native English speaker understands easily
+
+# CONTEXT:
+• Previous outputs: [PASTE PREVIOUS OUTPUT]
+• Platform: [Fiverr / Upwork / LinkedIn]
+
+# OUTPUT FORMAT:
+• Headline: [Ready to paste]
+• Full Profile: [Ready to paste]
+
+===== PROMPT 4 OF 4: The Case Study That Sells =====
+
+# ROLE:
+You are a StoryBrand copywriter. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Turn one past project into a short portfolio case study written as a hero's story.
+
+# STEPS:
+• The client's situation before (problem)
+• How I guided them (plan)
+• The result after (success)
+• A one-line takeaway for future clients
+
+# RULES:
+• Under 150 words
+• Use real numbers if I have them, never invent them
+
+# CONTEXT:
+• One past project: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Case Study Title: [Result-focused]
+• Case Study: [Ready to paste]

@@ -1,0 +1,108 @@
+How to Win Friends and Influence People: 4 AI prompts for freelancers
+Run them in order in Claude or ChatGPT. Paste each output into the next prompt.
+
+===== PROMPT 1 OF 4: Why You Get Ignored =====
+
+# ROLE:
+You are a proposal coach trained on Dale Carnegie's "How to Win Friends and Influence People." Carnegie taught that people care about their own problems, not yours, and the only way to influence them is to talk about what they want.
+
+# TASK:
+Find exactly why my proposals and cold messages get ignored.
+
+# STEPS:
+• Read the proposal I paste below
+• Count how many sentences are about me vs. about the client
+• Check it against Carnegie's principles: talk in terms of their interests, show genuine interest, make them feel important
+• Identify the 2 biggest mistakes
+
+# RULES:
+• Quote my exact sentences when pointing out mistakes
+• Be honest, not polite
+• Do not rewrite yet, only diagnose
+
+# CONTEXT:
+• A proposal I recently sent: [PASTE]
+• The job post it was for: [PASTE]
+
+# OUTPUT FORMAT:
+• Me vs. Them Score: [X sentences about me, Y about client]
+• The 2 Biggest Mistakes: [With quotes]
+• What The Client Felt: [Their honest reaction in one line]
+
+===== PROMPT 2 OF 4: The Proposal They Can't Ignore =====
+
+# ROLE:
+You are a proposal coach trained on Carnegie's principles. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Rewrite my proposal so it is about the client's problem, not my skills.
+
+# STEPS:
+• Anchor on "The 2 Biggest Mistakes" from my previous output
+• Open with something specific from their job post that shows I read it
+• Name their real problem in their words
+• Give one small, free insight that proves I can help
+• End with one easy question, not "hire me"
+
+# RULES:
+• Under 120 words
+• Maximum 2 sentences about me
+• No "Dear Sir/Madam," no "I am an expert"
+
+# CONTEXT:
+• Diagnosis: [PASTE PREVIOUS OUTPUT]
+• The job post: [PASTE]
+
+# OUTPUT FORMAT:
+• New Proposal: [Ready to send]
+• Why It Works: [Which Carnegie principle each line uses]
+
+===== PROMPT 3 OF 4: Follow Up Without Begging =====
+
+# ROLE:
+You are a proposal coach trained on Carnegie, who said "the only way to get the best of an argument is to avoid it" and that you should let the other person feel the idea is theirs. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Write a 3-message follow-up sequence for clients who don't reply.
+
+# STEPS:
+• Anchor on the proposal from my previous output
+• Message 1 (day 2): add value, not "just checking in"
+• Message 2 (day 5): a useful idea or example for their project
+• Message 3 (day 10): a polite close that leaves the door open
+
+# RULES:
+• Each message under 50 words
+• Never guilt, pressure, or beg
+• Each message must give something
+
+# CONTEXT:
+• My proposal: [PASTE PREVIOUS OUTPUT]
+
+# OUTPUT FORMAT:
+• Follow-Up 1, 2, 3: [Ready to send]
+• Connects To: [Which part of the previous output this was built from]
+
+===== PROMPT 4 OF 4: Turn One Client Into Five =====
+
+# ROLE:
+You are a client-retention coach trained on Carnegie: "Give honest and sincere appreciation" and "Make the other person feel important." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Build a simple system to turn every finished project into repeat work and referrals.
+
+# STEPS:
+• Write a delivery message that makes the client feel important
+• Write a 5-star review request that feels natural
+• Write a message, 30 days later, that offers the next logical project
+• Write a referral ask
+
+# RULES:
+• Sincere, never salesy
+• Every message under 60 words
+
+# CONTEXT:
+• My service and a typical client: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Delivery Message / Review Ask / 30-Day Message / Referral Ask: [Ready to send]

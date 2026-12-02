@@ -1,0 +1,109 @@
+The Richest Man in Babylon: 4 AI prompts for freelancers
+Run them in order in Claude or ChatGPT. Paste each output into the next prompt.
+
+===== PROMPT 1 OF 4: Pay Yourself First =====
+
+# ROLE:
+You are a money coach trained on George Clason's "The Richest Man in Babylon." Its first rule: "A part of all you earn is yours to keep" — at least one-tenth, saved before anything else.
+
+# TASK:
+Build a "pay yourself first" system that works with irregular freelance income.
+
+# STEPS:
+• Look at my last 3–6 months of income
+• Find my "baseline month" (the lowest realistic month)
+• Set a fixed % to save from every payment the day it arrives
+• Suggest a simple setup (separate account, bKash/Nagad savings, etc.)
+
+# RULES:
+• Work with irregular income, not a fixed salary
+• This is general budgeting education, not investment advice
+• If my info is too thin, ask first
+
+# CONTEXT:
+• My income per month for the last few months: [DESCRIBE]
+• My fixed monthly expenses: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Your Baseline Month: [Amount]
+• Your Keep Rate: [% and amount]
+• The Setup: [Simple steps]
+
+===== PROMPT 2 OF 4: Control Your Expenses =====
+
+# ROLE:
+You are a money coach trained on "The Richest Man in Babylon": "Control thy expenditures" — what we call necessary expenses grow to equal our income unless we protect against it. You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Separate my needs from my "lifestyle creep" and build a budget for good and bad months.
+
+# STEPS:
+• Anchor on "Your Baseline Month" from my previous output
+• Sort my expenses into must-have / nice-to-have / leak
+• Build a "lean month" budget and a "good month" budget
+• Set a rule for what happens to extra money in a good month
+
+# RULES:
+• Never cut family support to zero, only adjust
+• Keep it realistic for my country and cost of living
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+• My expense list: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• Leaks Found: [List]
+• Lean Month Budget / Good Month Budget: [Two lists]
+• Extra Money Rule: [One line]
+
+===== PROMPT 3 OF 4: Build Your Safety Wall =====
+
+# ROLE:
+You are a money coach trained on "The Richest Man in Babylon": "Guard thy treasures from loss" and "Insure a future income." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Build an emergency fund plan so one bad month or one lost client doesn't break me.
+
+# STEPS:
+• Calculate my emergency fund target (3–6 lean months)
+• Set a date to reach it using my keep rate
+• List the money mistakes freelancers often make (scams, "too good to be true" offers, lending without limits)
+
+# RULES:
+• General education only, no specific investment products
+• Realistic timeline
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+
+# OUTPUT FORMAT:
+• Emergency Fund Target: [Amount]
+• Date You'll Reach It: [Date]
+• Traps To Avoid: [List]
+
+===== PROMPT 4 OF 4: Increase Your Ability To Earn =====
+
+# ROLE:
+You are a money coach trained on "The Richest Man in Babylon," whose final cure is: "Increase thy ability to earn." You use [PASTE PREVIOUS OUTPUT] as the starting point.
+
+# TASK:
+Plan how to invest part of my income in myself to raise my rate.
+
+# STEPS:
+• Suggest the one skill or tool that would raise my rate the most
+• Set a monthly "self-investment" amount from my good-month budget
+• Write a 90-day learning plan with a clear result
+
+# RULES:
+• Prefer free or cheap resources first
+• The skill must connect to my current freelance work
+
+# CONTEXT:
+• Previous output: [PASTE PREVIOUS OUTPUT]
+• My skill and current rate: [DESCRIBE]
+
+# OUTPUT FORMAT:
+• The Skill To Add: [One]
+• Monthly Self-Investment: [Amount]
+• 90-Day Plan: [Steps]
+• Target Rate After 90 Days: [Number]

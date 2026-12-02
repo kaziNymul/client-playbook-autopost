@@ -1,0 +1,41 @@
+{
+  "note": "Times are UTC. 15:00 UTC = 9 PM Bangladesh.",
+  "posts": [
+    {
+      "folder": "carousel/output/post1-the-art-of-war",
+      "publish_at": "2026-12-02T02:40:00Z",
+      "status": "published",
+      "media_id": "manual-DgbgHF8COA2"
+    },
+    {
+      "folder": "carousel/output/post2-how-to-win-friends-and-influence-people",
+      "publish_at": "2026-12-03T15:00:00Z",
+      "status": "pending"
+    },
+    {
+      "folder": "carousel/output/post3-never-split-the-difference",
+      "publish_at": "2026-12-04T15:00:00Z",
+      "status": "pending"
+    },
+    {
+      "folder": "carousel/output/post4-100m-offers",
+      "publish_at": "2026-12-05T15:00:00Z",
+      "status": "pending"
+    },
+    {
+      "folder": "carousel/output/post5-building-a-storybrand",
+      "publish_at": "2026-12-06T15:00:00Z",
+      "status": "pending"
+    },
+    {
+      "folder": "carousel/output/post6-the-richest-man-in-babylon",
+      "publish_at": "2026-12-07T15:00:00Z",
+      "status": "pending"
+    },
+    {
+      "folder": "carousel/output/post7-influence",
+      "publish_at": "2026-12-08T15:00:00Z",
+      "status": "pending"
+    }
+  ]
+}
