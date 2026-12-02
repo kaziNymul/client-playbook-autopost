@@ -66,6 +66,8 @@ def publish(post, user_id):
 def main():
     data = json.loads(SCHEDULE.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
+    me = api("GET", "me", fields="user_id,username")
+    print(f"Token OK for @{me['username']}")
     pending = [p for p in data["posts"] if p["status"] == "pending"]
     if not pending:
         sys.exit("No pending posts left in schedule.json. Add new posts.")
@@ -75,8 +77,7 @@ def main():
         return
 
     post = due[0]
-    user_id = api("GET", "me", fields="user_id,username")["user_id"]
-    media_id = publish(post, user_id)
+    media_id = publish(post, me["user_id"])
     post.update(status="published", media_id=media_id, published_at=now.isoformat(timespec="seconds"))
     SCHEDULE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Published {post['folder']} as media {media_id}")
