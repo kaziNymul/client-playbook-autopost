@@ -66,19 +66,30 @@ def publish(post, user_id):
     return api("POST", f"{user_id}/media_publish", creation_id=carousel["id"])["id"]
 
 
+def soft_get(path, **params):
+    params["access_token"] = TOKEN
+    try:
+        r = requests.get(f"{GRAPH}/{path}", params=params, timeout=60)
+        return r.json() if r.ok else {}
+    except requests.RequestException:
+        return {}
+
+
 def discover_ig_ids():
-    """Find Instagram account IDs the token was granted access to."""
+    """Find Instagram account IDs reachable with this token (pages or business portfolios)."""
     ids = {}
-    dbg = api("GET", "debug_token", input_token=TOKEN).get("data", {})
-    for s in dbg.get("granular_scopes", []):
-        if s.get("scope", "").startswith("instagram"):
-            for t in s.get("target_ids", []):
-                ids[t] = None
-    pages = requests.get(f"{GRAPH}/me/accounts", params={"fields": "instagram_business_account{id,username}",
-                                                         "access_token": TOKEN}, timeout=60).json().get("data", [])
-    for p in pages:
+    for p in soft_get("me/accounts", fields="instagram_business_account{id,username}").get("data", []):
         if p.get("instagram_business_account"):
             ids[p["instagram_business_account"]["id"]] = p["instagram_business_account"].get("username")
+    for b in soft_get("me/businesses", fields="id,name").get("data", []):
+        for edge in ("owned_instagram_accounts", "instagram_accounts", "client_instagram_assets"):
+            for a in soft_get(f"{b['id']}/{edge}", fields="id,username").get("data", []):
+                ids[a["id"]] = a.get("username")
+    for s in soft_get("debug_token", input_token=TOKEN).get("data", {}).get("granular_scopes", []):
+        if s.get("scope", "").startswith("instagram"):
+            for t in s.get("target_ids", []):
+                ids.setdefault(t, None)
+    print(f"Discovered Instagram accounts: {ids or 'none'}")
     return list(ids)
 
 
