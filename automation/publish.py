@@ -66,6 +66,22 @@ def publish(post, user_id):
     return api("POST", f"{user_id}/media_publish", creation_id=carousel["id"])["id"]
 
 
+def discover_ig_ids():
+    """Find Instagram account IDs the token was granted access to."""
+    ids = {}
+    dbg = api("GET", "debug_token", input_token=TOKEN).get("data", {})
+    for s in dbg.get("granular_scopes", []):
+        if s.get("scope", "").startswith("instagram"):
+            for t in s.get("target_ids", []):
+                ids[t] = None
+    pages = requests.get(f"{GRAPH}/me/accounts", params={"fields": "instagram_business_account{id,username}",
+                                                         "access_token": TOKEN}, timeout=60).json().get("data", [])
+    for p in pages:
+        if p.get("instagram_business_account"):
+            ids[p["instagram_business_account"]["id"]] = p["instagram_business_account"].get("username")
+    return list(ids)
+
+
 def whoami():
     """Return (ig_user_id, username) for the account the token publishes to."""
     if not TOKEN:
@@ -75,10 +91,11 @@ def whoami():
         return me["user_id"], me["username"]
     ig_id = os.environ.get("IG_USER_ID", "").strip()
     if not ig_id:
-        pages = api("GET", "me/accounts", fields="instagram_business_account{id,username}").get("data", [])
-        found = [p["instagram_business_account"] for p in pages if p.get("instagram_business_account")]
-        hint = ", ".join(f"@{a['username']}={a['id']}" for a in found) or "none found via me/accounts"
-        sys.exit(f"IG_USER_ID secret is missing. Instagram accounts visible to this token: {hint}")
+        found = discover_ig_ids()
+        if len(found) != 1:
+            sys.exit(f"Set the IG_USER_ID secret. Instagram account IDs visible to this token: {found or 'none'}")
+        ig_id = found[0]
+        print(f"Using Instagram account ID {ig_id} from the token")
     me = api("GET", ig_id, fields="username")
     return ig_id, me["username"]
 
