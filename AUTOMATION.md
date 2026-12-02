@@ -5,18 +5,17 @@ A GitHub Actions job ([publish.yml](.github/workflows/publish.yml)) runs every d
 ## One-time setup (about 15 min)
 
 ### 1. Create the Meta app and get a token
-1. Go to **developers.facebook.com**, log in with Facebook, and click **My Apps → Create app**.
-2. Choose the use case **"Manage messaging & content on Instagram"** and finish creating the app.
-3. In the app, open **Instagram → API setup with Instagram login**.
-4. Under **App roles → Roles → Instagram Testers**, add `client_playbook`. Then, in the Instagram app, go to **Settings → Apps and websites → Tester invites** and accept the invite.
-5. Back in **API setup**, click **Add account**, log in as `client_playbook`, and allow the content publishing permission.
-6. Click **Generate token** and copy it. It's a long-lived token that lasts 60 days.
+1. Go to **developers.facebook.com** and click **My Apps → Create app**. Choose **"Manage messaging & content on Instagram"** and connect a business portfolio.
+2. Go to **Use cases → Customize → API setup with Unified login → Create new configuration**. Pick a **System-user access token** (never expires), select the Instagram account `client_playbook`, and keep the `instagram_basic` and `instagram_content_publish` permissions.
+3. Generate the token and note the **Instagram account ID**.
 
-### 2. Save the token in GitHub (don't paste it in chat)
-Open https://github.com/kaziNymul/client-playbook-autopost/settings/secrets/actions, click **New repository secret**, and name it `IG_ACCESS_TOKEN`.
+### 2. Save the secrets in GitHub (don't paste them in chat)
+Open https://github.com/kaziNymul/client-playbook-autopost/settings/secrets/actions and add:
+- `IG_ACCESS_TOKEN`: the token
+- `IG_USER_ID`: the Instagram account ID. If you don't know it, run the workflow once and the error message lists the accounts it can see.
 
-### 3. Optional: keep the token alive automatically
-Create a fine-grained personal access token at github.com/settings/tokens for **only this repo**, with **Secrets: Read and write**. Save it as the secret `GH_PAT`. The workflow then refreshes the Instagram token every Sunday. Without it, you'll need to replace the token every 60 days.
+### 3. Token renewal
+System-user tokens never expire, so there's nothing to do. Only if you use an Instagram-login token (starts with `IGAA`) instead: add a `GH_PAT` secret (a fine-grained token with Secrets read/write for this repo) so the token refreshes every Sunday.
 
 ### 4. Test
 Go to **Actions → Publish Instagram carousel → Run workflow**. The log should say `Token OK for @client_playbook`. It only publishes a post if one is due.
