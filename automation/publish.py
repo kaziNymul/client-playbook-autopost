@@ -1,7 +1,8 @@
 """Publish the next due carousel from schedule.json to Instagram.
 
 Runs in GitHub Actions. Needs env:
-  IG_ACCESS_TOKEN  Instagram API (Instagram Login) long-lived token
+  IG_ACCESS_TOKEN  Instagram Login token (starts with IGAA) or a Meta system-user token
+  IG_USER_ID       Instagram account ID; required for system-user tokens (graph.facebook.com)
   GITHUB_REPOSITORY, BRANCH (default main)  used to build public raw image URLs
 
 Publishes at most one post per run, then marks it "published" in schedule.json.
@@ -15,13 +16,15 @@ from pathlib import Path
 
 import requests
 
-GRAPH = "https://graph.instagram.com/v21.0"
+TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+# Instagram Login tokens use graph.instagram.com; Facebook/system-user tokens use graph.facebook.com
+GRAPH = "https://graph.instagram.com/v21.0" if TOKEN.startswith("IG") else "https://graph.facebook.com/v21.0"
 ROOT = Path(__file__).resolve().parent.parent
 SCHEDULE = ROOT / "schedule.json"
 
 
 def api(method, path, **params):
-    params["access_token"] = os.environ["IG_ACCESS_TOKEN"]
+    params["access_token"] = TOKEN
     r = requests.request(method, f"{GRAPH}/{path}", data=params if method == "POST" else None,
                          params=params if method == "GET" else None, timeout=60)
     if r.status_code >= 400:
@@ -63,11 +66,28 @@ def publish(post, user_id):
     return api("POST", f"{user_id}/media_publish", creation_id=carousel["id"])["id"]
 
 
+def whoami():
+    """Return (ig_user_id, username) for the account the token publishes to."""
+    if not TOKEN:
+        sys.exit("IG_ACCESS_TOKEN secret is missing.")
+    if "graph.instagram.com" in GRAPH:
+        me = api("GET", "me", fields="user_id,username")
+        return me["user_id"], me["username"]
+    ig_id = os.environ.get("IG_USER_ID", "").strip()
+    if not ig_id:
+        pages = api("GET", "me/accounts", fields="instagram_business_account{id,username}").get("data", [])
+        found = [p["instagram_business_account"] for p in pages if p.get("instagram_business_account")]
+        hint = ", ".join(f"@{a['username']}={a['id']}" for a in found) or "none found via me/accounts"
+        sys.exit(f"IG_USER_ID secret is missing. Instagram accounts visible to this token: {hint}")
+    me = api("GET", ig_id, fields="username")
+    return ig_id, me["username"]
+
+
 def main():
     data = json.loads(SCHEDULE.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
-    me = api("GET", "me", fields="user_id,username")
-    print(f"Token OK for @{me['username']}")
+    user_id, username = whoami()
+    print(f"Token OK for @{username}")
     pending = [p for p in data["posts"] if p["status"] == "pending"]
     if not pending:
         sys.exit("No pending posts left in schedule.json. Add new posts.")
@@ -77,7 +97,7 @@ def main():
         return
 
     post = due[0]
-    media_id = publish(post, me["user_id"])
+    media_id = publish(post, user_id)
     post.update(status="published", media_id=media_id, published_at=now.isoformat(timespec="seconds"))
     SCHEDULE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Published {post['folder']} as media {media_id}")

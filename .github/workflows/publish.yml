@@ -24,6 +24,7 @@ jobs:
       - name: Publish next due post
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           BRANCH: ${{ github.ref_name }}
         run: python automation/publish.py
       - name: Save schedule status
@@ -46,6 +47,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           [ "$(date -u +%u)" = "7" ] || { echo "Not Sunday, skipping"; exit 0; }
+          case "$IG_ACCESS_TOKEN" in IG*) ;; *) echo "System-user token never expires, nothing to refresh"; exit 0;; esac
           NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_ACCESS_TOKEN" | python3 -c "import json,sys; print(json.load(sys.stdin)['access_token'])")
           if [ -n "$GH_TOKEN" ]; then
             gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NEW"
